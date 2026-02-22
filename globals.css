@@ -1,0 +1,216 @@
+import { Navigation } from "@/components/navigation"
+import { Footer } from "@/components/footer"
+import Image from "next/image"
+
+export const metadata = {
+  title: "症例写真 | 小さな美肌研究室",
+  description: "小さな美肌研究室の施術症例をご紹介します。",
+}
+
+export default function CaseStudiesPage() {
+  return (
+    <div className="min-h-screen bg-white">
+      <Navigation />
+
+      <main className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto">
+          {/* Page Header */}
+          <div className="text-center mb-16">
+            <h1 className="text-4xl md:text-5xl font-[family-name:var(--font-noto-sans)] font-light text-gray-800 mb-4">症例写真</h1>
+            <p className="text-gray-600 leading-relaxed max-w-2xl mx-auto">
+              実際の施術例をご紹介いたします。
+              <br />
+              お客様の変化をぜひご覧ください。
+            </p>
+          </div>
+
+          {/* Case Study 1 */}
+          <div className="mb-20">
+            <div className="bg-[#faf8f5] rounded-lg overflow-hidden">
+              {/* Case Title */}
+              <div className="p-6 md:p-8 border-b border-gray-200">
+                <h2 className="text-2xl md:text-3xl font-[family-name:var(--font-noto-sans)] font-light text-gray-800 mb-2">小顔・たるみ改善コース</h2>
+                <p className="text-gray-600">３週間に1度ペースで4ヶ月</p>
+              </div>
+
+              {/* Before/After Image */}
+              <div className="p-6 md:p-8">
+                <div className="relative w-full aspect-[16/9] max-w-4xl mx-auto">
+                  <Image
+                    src="/images/case-study-sagging.jpg"
+                    alt="小顔・たるみ改善コース Before/After"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+
+                {/* Description */}
+                <div className="mt-6 text-center">
+                  <p className="text-gray-700 leading-relaxed">
+                    ３週間に1度のペースで4ヶ月間施術を受けられた例です。
+                    <br />
+                    ほうれい線の改善、肌のハリ感と透明感の向上が見られます。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Case Study 4 */}
+          <div className="mb-20">
+            <div className="bg-[#faf8f5] rounded-lg overflow-hidden">
+              {/* Case Title */}
+              <div className="p-6 md:p-8 border-b border-gray-200">
+                <h2 className="text-2xl md:text-3xl font-[family-name:var(--font-noto-sans)] font-light text-gray-800 mb-2">小顔・たるみ改善コース＋ダクトピール</h2>
+                <p className="text-gray-600">３週間に1度ペース4ヶ月</p>
+              </div>
+
+              {/* Before/After Image */}
+              <div className="p-6 md:p-8">
+                <div className="relative w-full aspect-[16/9] max-w-4xl mx-auto">
+                  <Image
+                    src="/images/case-study-duct-peel.jpg"
+                    alt="小顔・たるみ改善コース＋ダクトピール Before/After"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+
+                {/* Description */}
+                <div className="mt-6 text-center">
+                  <p className="text-gray-700 leading-relaxed">
+                    ３週間に1度のペースで4ヶ月間施術を受けられた例です。
+                    <br />
+                    フェイスラインの引き締まり、顎周りのたるみ改善が見られます。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Case Study 5 */}
+          <div className="mb-20">
+            <div className="bg-[#faf8f5] rounded-lg overflow-hidden">
+              {/* Case Title */}
+              <div className="p-6 md:p-8 border-b border-gray-200">
+                <h2 className="text-2xl md:text-3xl font-[family-name:var(--font-noto-sans)] font-light text-gray-800 mb-2">小顔・たるみ改善コース</h2>
+                <p className="text-gray-600">月1回3ヶ月</p>
+              </div>
+
+              {/* Before/After Images - Side and Front View */}
+              <div className="p-6 md:p-8">
+                <div className="space-y-8">
+                  {/* Side View */}
+                  <div>
+                    <h3 className="text-lg font-medium text-gray-700 mb-4 text-center">横から</h3>
+                    <div className="relative w-full aspect-square max-w-2xl mx-auto">
+                      <Image
+                        src="/images/case-study-monthly-side.jpg"
+                        alt="小顔・たるみ改善コース 横から Before/After"
+                        fill
+                        className="object-contain"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Front View */}
+                  <div>
+                    <h3 className="text-lg font-medium text-gray-700 mb-4 text-center">前から</h3>
+                    <div className="relative w-full aspect-[16/9] max-w-4xl mx-auto">
+                      <Image
+                        src="/images/case-study-monthly-front.jpg"
+                        alt="小顔・たるみ改善コース 前から Before/After"
+                        fill
+                        className="object-contain"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                {/* Description */}
+                <div className="mt-6 text-center">
+                  <p className="text-gray-700 leading-relaxed">
+                    月1回のペースで3ヶ月間施術を受けられた例です。
+                    <br />
+                    フェイスラインの引き締まり、肌のハリ感の向上が見られます。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Case Study 6 - Duct Peel + Low Frequency Pigmentation Care */}
+          <div className="mb-20">
+            <div className="bg-[#faf8f5] rounded-lg overflow-hidden">
+              {/* Case Title */}
+              <div className="p-6 md:p-8 border-b border-gray-200">
+                <h2 className="text-2xl md:text-3xl font-[family-name:var(--font-noto-sans)] font-light text-gray-800 mb-2">ダクトピール＋低周波シミケア</h2>
+                <p className="text-gray-600">1回施術 ２週間後</p>
+              </div>
+
+              {/* Before/After Image */}
+              <div className="p-6 md:p-8">
+                <div className="relative w-full aspect-[16/9] max-w-4xl mx-auto">
+                  <Image
+                    src="/images/case-study-duct-peel-pigmentation.jpg"
+                    alt="ダクトピール＋低周波シミケア Before/After"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+
+                {/* Description */}
+                <div className="mt-6 text-center">
+                  <p className="text-gray-700 leading-relaxed">
+                    ダクトピールと低周波シミケアを1回施術後、２週間後の状態です。
+                    <br />
+                    頬のシミ・色素沈着が薄くなり、肌のトーンが明るくなっているのがわかります。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Case Study 7 - Small Face + Sagging Improvement Course 6 Months */}
+          <div className="mb-20">
+            <div className="bg-[#faf8f5] rounded-lg overflow-hidden">
+              {/* Case Title */}
+              <div className="p-6 md:p-8 border-b border-gray-200">
+                <h2 className="text-2xl md:text-3xl font-[family-name:var(--font-noto-sans)] font-light text-gray-800 mb-2">小顔・たるみ改善コース</h2>
+                <p className="text-gray-600">月1回6ヵ月</p>
+              </div>
+
+              {/* Before/After Image */}
+              <div className="p-6 md:p-8">
+                <div className="relative w-full aspect-[16/9] max-w-4xl mx-auto">
+                  <Image
+                    src="/images/case-study-small-face-sagging-improvement.jpg"
+                    alt="小顔・たるみ改善コース Before/After"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+
+                {/* Description */}
+                <div className="mt-6 text-center">
+                  <p className="text-gray-700 leading-relaxed">
+                    月1回のペースで6ヶ月間施術を受けられた例です。
+                    <br />
+                    目の下のたるみが改善され、目元がシャープになり、顔全体が引き締まった印象になりました。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Placeholder for future case studies */}
+          <div className="text-center text-gray-500 py-12">
+            <p>その他の症例も順次追加予定です</p>
+          </div>
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  )
+}

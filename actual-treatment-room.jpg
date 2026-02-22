@@ -1,0 +1,66 @@
+import Link from "next/link"
+import { MapPin, Clock } from "lucide-react"
+import Image from "next/image"
+
+export function Footer() {
+  return (
+    <footer className="bg-white/95 border-t border-gray-200 mt-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <div className="mb-4">
+              <Image
+                src="/logo-with-text.png"
+                alt="小さな美肌研究室"
+                width={350}
+                height={70}
+                className="object-contain h-12 md:h-16 w-auto"
+              />
+            </div>
+            <p className="text-gray-700 text-sm leading-relaxed">
+              あなたの肌に寄り添う、特別な時間をお届けします。完全予約制のプライベートサロンで、お一人おひとりに合わせたオーダーメイドの施術をご提供いたします。
+            </p>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-gray-800 mb-4">営業情報</h3>
+            <div className="space-y-3 text-sm text-gray-700">
+              <div className="flex items-center space-x-2">
+                <Clock className="h-4 w-4 text-gray-600" />
+                <span>10:00〜17:00（最終受付16:00）</span>
+              </div>
+              <div className="flex items-center space-x-2">
+                <MapPin className="h-4 w-4 text-gray-600" />
+                <span>定休日:火曜日・土曜日</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-gray-800 mb-4">メニュー</h3>
+            <div className="space-y-2 text-sm">
+              <Link href="/treatments" className="block text-gray-700 hover:text-gray-900 transition-colors">
+                施術メニュー
+              </Link>
+              <Link href="/faq" className="block text-gray-700 hover:text-gray-900 transition-colors">
+                よくある質問
+              </Link>
+              <Link href="/contact" className="block text-gray-700 hover:text-gray-900 transition-colors">
+                ご予約・お問い合わせ
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-gray-200 mt-8 pt-8 text-center text-sm text-gray-600">
+          <div className="mb-2">
+            <Link href="/privacy-policy" className="text-gray-600 hover:text-gray-800 transition-colors">
+              プライバシーポリシー
+            </Link>
+          </div>
+          <p>&copy; 2025 小さな美肌研究室. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  )
+}
